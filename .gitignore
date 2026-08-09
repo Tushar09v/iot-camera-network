@@ -9,8 +9,10 @@ db/
 logs/
 *.log
 
-# Runtime Snapshots
+# Runtime Snapshots & Face Data
 snapshots/
+known_faces/*
+!known_faces/.gitkeep
 
 # Telegram credentials / private configuration
 telegram_config.properties
