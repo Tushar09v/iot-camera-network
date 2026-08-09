@@ -1,0 +1,23 @@
+# Build output & Maven artifacts
+target/
+*.class
+dependency-reduced-pom.xml
+
+# Databases & Runtime Logs
+db/
+*.db
+logs/
+*.log
+
+# Runtime Snapshots
+snapshots/
+
+# Telegram credentials / private configuration
+telegram_config.properties
+
+# IDE files & OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
